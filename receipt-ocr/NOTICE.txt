@@ -1,0 +1,6 @@
+Browser-only OCR dependencies (Apache-2.0)
+Tesseract.js v7.0.0, https://github.com/naptha/tesseract.js (LICENSE.md)
+Tesseract.js core v7.0.0, https://github.com/naptha/tesseract.js-core (LICENSE)
+Tesseract tessdata_fast English and Thai, https://github.com/tesseract-ocr/tessdata_fast (LICENSE)
+PDF.js v5.6.205, https://github.com/mozilla/pdf.js (pdfjs-LICENSE.txt)
+Distributed without changes from upstream packages.
